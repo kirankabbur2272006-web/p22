@@ -1,0 +1,17 @@
+
+# P = Principal amount
+# R = Rate of interest
+# T = Time in years
+
+def calculate_simple_interest(P, R, T):
+    SI = (P * R * T) / 100
+    return SI
+
+
+# Example usage
+P = 10000  # Principal
+R = 5      # Rate (%)
+T = 3      # Time (years)
+
+simple_interest = calculate_simple_interest(P, R, T)
+print(f"Simple Interest: ₹{simple_interest}")
